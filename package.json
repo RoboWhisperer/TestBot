@@ -72,7 +72,7 @@
     "spotify-url-info": "^3.2.18",
     "spotify-web-api-node": "^5.0.2",
     "undici": "^6.18.2",
-    "uuid": "^11.1.0",
+    "uuid": "^14.0.0",
     "wcard-gen": "^2.0.31",
     "yahoo-finance2": "^2.13.3",
     "yt-dlp-core": "^2.4.0",
